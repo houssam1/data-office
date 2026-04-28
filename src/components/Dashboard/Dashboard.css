@@ -1,0 +1,55 @@
+/* src/components/Dashboard/Dashboard.css */
+.dashboard-section {
+  background-color: var(--bg-primary);
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-xl);
+}
+
+.dashboard-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-xl);
+  transition: all var(--transition-base);
+}
+
+.dashboard-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.dashboard-card__header {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-lg);
+  color: var(--text-primary);
+}
+
+.dashboard-card__header h3 {
+  font-size: var(--font-size-base);
+  font-weight: 600;
+}
+
+.dashboard-card__header svg {
+  color: var(--accent);
+}
+
+.dashboard-card__chart {
+  width: 100%;
+}
+
+/* Label du PieChart lisible */
+.recharts-pie-label-text {
+  font-size: 11px;
+  fill: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
